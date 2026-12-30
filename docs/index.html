@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="icon" href="heart.svg" type="image/svg+xml" />
+    <link rel="canonical" href="https://boyz.adderall.pro/" />
+    <meta
+      name="description"
+      content="A dedicated multi-input aim group. Watch the Addy Boyz clip archive and meet the crew."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://boyz.adderall.pro/" />
+    <meta property="og:title" content="Addy Boyz — Clip Archive" />
+    <meta
+      property="og:description"
+      content="A dedicated multi-input aim group. Meet the crew and watch our latest clips."
+    />
+    <meta property="og:image" content="https://boyz.adderall.pro/share.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Addy Boyz lettering over a rainy dusk skyline" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Addy Boyz — Clip Archive" />
+    <meta
+      name="twitter:description"
+      content="A dedicated multi-input aim group. Meet the crew and watch our latest clips."
+    />
+    <meta name="twitter:image" content="https://boyz.adderall.pro/share.jpg" />
+    <title>Addy Boyz — clip archive</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="window">
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+      <filter id="red-ink" color-interpolation-filters="sRGB">
+        <feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 .14  0 0 0 0 .2  1.7 -1.7 0 0 0" />
+      </filter>
+    </svg>
+    <div class="sky" aria-hidden="true"><canvas></canvas></div>
+    <header>
+      <div class="wrap">
+        <a href="#archive" id="logo" aria-label="Addy Boyz home">
+          <img src="brush.png" width="2520" height="452" alt="Addy Boyz" />
+          <span class="est">EST. 2026</span>
+        </a>
+        <nav aria-label="Main">
+          <a href="#archive">archive</a>
+          <a href="#members">members</a>
+          <a href="#about">about</a>
+          <a href="#apply">apply</a>
+        </nav>
+      </div>
+    </header>
+    <div class="wrap layout">
+      <aside>
+        <h2>members</h2>
+        <div id="roster"></div>
+      </aside>
+      <main id="content" tabindex="-1"></main>
+      <div class="margin" aria-hidden="true">
+        <img src="eyes.png" class="eyes" alt="" />
+        <img src="heart.png" class="heart" alt="" />
+      </div>
+    </div>
+    <template id="shuffle">
+      <button type="button" class="cassette" aria-label="Pick a random clip">
+        <svg aria-hidden="true" viewBox="0 0 100 64" fill="none">
+          <rect
+            x="1"
+            y="1"
+            width="98"
+            height="62"
+            rx="5"
+            fill="#15161c"
+            stroke="#c6bcb4"
+            stroke-width="2"
+          />
+          <rect x="7" y="6" width="86" height="42" rx="4" fill="#f4dfc4" />
+          <path d="M7 23H93V42H7Z" fill="#ba2334" />
+          <path d="M7 38H93V41H7Z" fill="#6d1e2c" />
+          <path d="M14 16L86 14M21 18L68 17" stroke="#302326" stroke-width="1.8" />
+          <rect x="18" y="20" width="64" height="25" rx="12" fill="#10121a" stroke="#d6c0a5" />
+          <path d="M43 29H57V36H43Z" fill="#77564d" />
+          <g stroke="#eedfcc" stroke-width="3">
+            <circle cx="31" cy="32.5" r="8" />
+            <circle cx="69" cy="32.5" r="8" />
+            <g stroke-dasharray="3 3.28" class="reels">
+              <circle cx="31" cy="32.5" r="5" />
+              <circle cx="69" cy="32.5" r="5" />
+            </g>
+          </g>
+          <path d="M19 62L23 51H77L81 62" stroke="#998e86" stroke-width="2" />
+          <g fill="#dbcbbb">
+            <circle cx="33" cy="57" r="2" />
+            <circle cx="67" cy="57" r="2" />
+            <circle cx="7" cy="57" r="1.6" />
+            <circle cx="93" cy="57" r="1.6" />
+          </g>
+        </svg>
+        <span role="tooltip">pick a random clip</span>
+      </button>
+    </template>
+    <template id="join">
+      <section class="panel join">
+        <h2>
+          join addy boyz
+          <span>♡</span>
+        </h2>
+        <ul>
+          <li>
+            Post at least
+            <strong>one clipdump a month.</strong>
+          </li>
+          <li>Play on controller or mouse and keyboard (MNK).</li>
+          <li>
+            Stay moderately active. You can keep to yourself. Chatting and joining calls are
+            optional.
+          </li>
+        </ul>
+        <div class="tagline">
+          <h3>pick your two-letter tag</h3>
+          <p>
+            We’ll make opening and closing slides for your clips with the two letters you choose.
+          </p>
+          <p class="example">
+            Machixo
+            <span>→</span>
+            <b>XO</b>
+          </p>
+        </div>
+        <div class="contacts">
+          <a
+            class="label dm"
+            target="_blank"
+            rel="noopener noreferrer"
+            href="https://x.com/messages/compose?recipient_id=453589186"
+          >
+            DM @Machixo ↗
+          </a>
+          <a
+            class="label dm"
+            target="_blank"
+            rel="noopener noreferrer"
+            href="https://x.com/messages/compose?recipient_id=390114369"
+          >
+            DM @Wachiko ↗
+          </a>
+        </div>
+        <small>
+          You can also tap Message on
+          <a target="_blank" rel="noopener noreferrer" href="https://x.com/Machixo">@Machixo</a>
+          (main) or
+          <a target="_blank" rel="noopener noreferrer" href="https://x.com/Wachiko">@Wachiko</a>
+          .
+        </small>
+      </section>
+    </template>
+    <template id="story">
+      <section class="panel story">
+        <h2>addy boyz ♡</h2>
+        <p>A dedicated multi-input aim group.</p>
+        <p>
+          This is our shared archive. Pick a name to see their clips, or scroll through the whole
+          crew.
+        </p>
+        <a href="#archive">back to the archive →</a>
+      </section>
+    </template>
+    <script src="feed.js"></script>
+    <script src="app.js"></script>
+    <script src="rain.js"></script>
+  </body>
+</html>
